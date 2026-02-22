@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Love Page</title>
+<style>
+/* ===== CSS ===== */
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* صفحة الباسورد */
+#password-screen {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background: url('https://i.postimg.cc/KY49hDV7/SN.jpg') no-repeat center center/cover;
+    backdrop-filter: blur(6px);
+}
+
+.password-box {
+    background: rgba(255,255,255,0.5);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.password-box input {
+    padding:10px;
+    width:80%;
+    margin-top:10px;
+    border-radius:10px;
+    border:none;
+}
+
+.password-box button {
+    padding:10px 20px;
+    margin-top:10px;
+    border:none;
+    background:pink;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* صفحة المحتوى */
+#content-screen {
+    display:none;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    height:100vh;
+    background:pink;
+    position:relative;
+    overflow:hidden;
+}
+
+#content-screen h1 { font-size:2em; margin-bottom:20px; }
+#content-screen p { font-size:1.2em; max-width:500px; }
+
+/* قلوب متحركة */
+@keyframes floatHearts {
+  0% {transform: translate
